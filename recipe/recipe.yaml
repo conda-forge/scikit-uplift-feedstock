@@ -1,6 +1,6 @@
 context:
   name: scikit-uplift
-  version: "0.7.1"
+  version: "0.8.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 68b2efe703a6e9b0af4392d46e959339fa5c35579dafbc47c03765eec4b5a3db
+  sha256: 843524b90a4c8a170f4df0e42354bc7d3f42ee568b81f60544978fa73482a80c
 
 build:
   noarch: python
